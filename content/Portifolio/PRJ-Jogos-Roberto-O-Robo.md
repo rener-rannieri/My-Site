@@ -21,7 +21,7 @@ tags:
 
 Jogo narrativo feito com Twine.
 
-Um robô busca a uma parte que falta nele.
+Um robô busca a parte que falta nele.
 
 
 ---

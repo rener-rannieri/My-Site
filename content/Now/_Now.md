@@ -7,7 +7,7 @@ aliases:
 ---
 
 > [!info]- Ultima Atualização
-> Atualizado em 25 de novembro de 2025.
+> Atualizado em 05 de dezembro de 2025.
 
 ---
 
@@ -22,20 +22,21 @@ Pense nisso como um pequeno diário de bordo — um registro das **coisas que me
 
 # 🎯 Projetos
 
-O que estou desenvolvendo agora (delimitado por prazos):
+O que estou desenvolvendo agora (**delimitado por prazos**):
 
 > 🎞 **Animação:**
-> - 🔥 Fazendo [[93c156d511|curso]] de roteiro e storytelling na [Udemy](https://www.udemy.com/course/historiaeroteiro)  | 📅 14/12;
-> - 🔥 Criando Roteiro Spec da série animada *Star Trek - Lower Decks* | 📅 20/12; %% [[c15deb9e2f]] %%
-> - 🔥 Pesquisando sobre a relação comum entre tema e idade para animação | 📅 01/12; %% [[e5d5c35af4]] %%
+> - 🔥 Fazendo [[93c156d511|curso]] de roteiro e storytelling na [Udemy](https://www.udemy.com/course/historiaeroteiro) (Unidade 1 a 3) | ❌ 14/12 → 📅 21/12; %% Unidade 3 a 6: 04/01 → 01/02 %%
+> - 🔥 Criando Roteiro Spec da série animada *Star Trek - Lower Decks* | 📅 21/12; %% [[c15deb9e2f]] %%
+> - 🔥 Pesquisando sobre a relação comum entre tema e idade para animação | ❌ 01/12 → 📅 07/12; %% [[e5d5c35af4]] ==rushar isso em um unico dia! ou sabado e segunda…==%%
 
 > 🎮 **Jogos:**
-> - 🔥 Desenvolvendo [[PRJ-Jogos-Roberto-O-Robo|jogo narrativo]] com Twine | 📅 7/12; %% [[d3fe2442db]] %%
-> - 🔥 Criando perfil centralizado e coletivo para publicar os diferentes tipos de projetos | 📅 01/12; %% [[b4e9f56621]] %%
+> - 🔥 Desenvolvendo [[PRJ-Jogos-Roberto-O-Robo|jogo narrativo]] com Twine | ❌ 7/12 → 📅 21/12; %% [[d3fe2442db]] %%
+> - 🔥 Criando perfil centralizado e coletivo para publicar os diferentes tipos de projetos — KŌRÜX | ❌ 01/12 → 📅 07/12;
 
 > 💎 **Prisma:**
 > - 🏄🏽‍♂️ [[Prisma_Surf_1-Musica|Surfando]] em criar música;
-> - 🔥Criando [[fcb808f9b8|album]] com o aplicativo/jogo [ODDADA](https://store.steampowered.com/app/1627870/ODDADA/) | 📅 30/11;
+> - 🔥Criando [[PRJ-Oddada|album]] com o aplicativo/jogo [ODDADA](https://store.steampowered.com/app/1627870/ODDADA/) | ❌ 30/11 → 📅 7/12;
+> - 🔥Criando album com o aplicativo [Rytmik Studio](https://store.steampowered.com/app/657280/Rytmik_Studio/) | 📅 11/01; %% [[f1d1c0b971]] %% 
 
 > 🚧 **Desenvolvimento do Site**
 > - 🔥 [[SU_VSN_0-0-5|🧩 0.0.5]] (OlympyA → Trihas)
@@ -62,9 +63,9 @@ O que estou desenvolvendo agora (delimitado por prazos):
 De **out/2025** até **mar/2026**, tenho a intenção de:
 
 - 🌐 Publicar os principais espaços do meu [[_Site-Desenvolvimento|site]] e habituar-se ao fluxo de trabalho através da [[LOG_Outubro-2025#^zul4lb|aprendizagem pública]];
-- 🎞 Revisar os fundamentos da narrativa ficcional, aprender roteiro audiovisual (para animação) e publicar ao menos 5 projetos;
-- 🎮 Aprender GDevelop e publicar no mínimo 3 jogos;
-- 💎 Publicar ao menos 5 projetos através do espaço [[_Prisma|Prisma]];
+- 🎞 Revisar os fundamentos da narrativa ficcional, aprender roteiro audiovisual (para animação) e publicar ao menos 5 projetos (0/5);
+- 🎮 Aprender GDevelop e publicar no mínimo 3 jogos (0/3);
+- 💎 Publicar ao menos 5 projetos através do espaço [[_Prisma|Prisma]] (2/5);
 - 🧠 Retornar a ler e a estudar diariamente nos moldes do *Basb* e *Zetellkasten*;
 - 🌞 Fortalecer a rotina de meditação;
 - 💚 Começar a correr;
@@ -80,7 +81,7 @@ Em um nível mais amplo, essas são as minhas prioridades:
 - 🌟 Criar segurança financeira para mim e minha família;
 - 🌟 Manter o equilíbrio entre deveres, tempo livre e descanso;
 - 🌟 Manter a meditação como caminho;
-- 🌟 Ajustar a proporção entre *input/ouput* e superar a relação com o perfeccionismo;
+- 🌟 Ajustar a proporção entre *input/ouput* e superar a dificuldade com o perfeccionismo;
 
 
 ---
@@ -94,9 +95,9 @@ O que ando fazendo no tempo livre?
 - **🎶 Ouvindo**
 	- …
 - **🕹 Jogando**
-	- Late Shift
-	- Need For Speed: The Run
-	- River Tails - Stronger Together
+	- Tinykin (Plataforma 3D)
+	- Erica (FMV)
+	- River Tails (Coop)
 - **📖 Lendo**
 	- Gêneros Cinematográficos - Luis Nogueira
 	- Making Music - Dennis DeSantis
