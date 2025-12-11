@@ -7,7 +7,7 @@ aliases:
 ---
 
 > [!info]- Ultima Atualização
-> Atualizado em 05 de dezembro de 2025.
+> Atualizado em 11 de dezembro de 2025.
 
 ---
 
@@ -27,16 +27,18 @@ O que estou desenvolvendo agora (**delimitado por prazos**):
 > 🎞 **Animação:**
 > - 🔥 Fazendo [[93c156d511|curso]] de roteiro e storytelling na [Udemy](https://www.udemy.com/course/historiaeroteiro) (Unidade 1 a 3) | ❌ 14/12 → 📅 21/12; %% Unidade 3 a 6: 04/01 → 01/02 %%
 > - 🔥 Criando Roteiro Spec da série animada *Star Trek - Lower Decks* | 📅 21/12; %% [[c15deb9e2f]] %%
-> - 🔥 Pesquisando sobre a relação comum entre tema e idade para animação | ❌ 01/12 → 📅 07/12; %% [[e5d5c35af4]] ==rushar isso em um unico dia! ou sabado e segunda…==%%
+> - 🔥 Pesquisando sobre a relação comum entre tema e idade para animação | ❌ 01/12 → ❌ 07/12 → → 📅 21/12; %% [[e5d5c35af4]] ==rushar isso em um unico dia! ou sabado e segunda…==%%
 
 > 🎮 **Jogos:**
 > - 🔥 Desenvolvendo [[PRJ-Jogos-Roberto-O-Robo|jogo narrativo]] com Twine | ❌ 7/12 → 📅 21/12; %% [[d3fe2442db]] %%
-> - 🔥 Criando perfil centralizado e coletivo para publicar os diferentes tipos de projetos — KŌRÜX | ❌ 01/12 → 📅 07/12;
+> - 🔥 Criando perfil centralizado e coletivo para publicar os diferentes tipos de projetos — KŌRÜX | ❌ 01/12 → ❌ 13/12 → 📅;
 
 > 💎 **Prisma:**
-> - 🏄🏽‍♂️ [[Prisma_Surf_1-Musica|Surfando]] em criar música;
-> - 🔥Criando [[PRJ-Oddada|album]] com o aplicativo/jogo [ODDADA](https://store.steampowered.com/app/1627870/ODDADA/) | ❌ 30/11 → 📅 7/12;
-> - 🔥Criando album com o aplicativo [Rytmik Studio](https://store.steampowered.com/app/657280/Rytmik_Studio/) | 📅 11/01; %% [[f1d1c0b971]] %% 
+> - 🏄🏽‍♂️ [[Prisma_Surf_1-Musica|Surfando]] em música;
+> - 🔥Criando faixa para [Music Composer Jam #2](https://itch.io/jam/music-composer-jam-2) | 📅 20/12;
+> - 🔥Criando album com o aplicativo [Rytmik Studio](https://store.steampowered.com/app/657280/Rytmik_Studio/) | 📅 11/01; %% [[f1d1c0b971]] %%
+> - …
+> - ⏭ Albúm para [Friendly Music "Jamuary"](https://itch.io/jam/friendly-music-jamuary-2026)
 
 > 🚧 **Desenvolvimento do Site**
 > - 🔥 [[SU_VSN_0-0-5|🧩 0.0.5]] (OlympyA → Trihas)
@@ -50,9 +52,11 @@ O que estou desenvolvendo agora (**delimitado por prazos**):
 > ✅ **Finalizado (Últimos 10)**
 > - **✅ 15/11 →**  Revisando notas do evento organizado por [Estúdio Escola de Animação](https://estudioescola.com.br);
 > - **✅ 19/11 →**  [[SU_VSN_0-0-6|🧩 0.0.6]] (Now Page)
-> - **✅ 21/11 →**  Definido gênero de foco em aprendizagem/desenvolvimento de jogos [[Now - Genero de Foco + Ferramentas|(Puzzle e Adventure)]]  | 📅 23/11;
-> - **✅ 22/11 →** Criado faixa [[PRJ-Prisma-Musica-Realms-Unseen|ambient/drone]] para [Impressions Composing Jam](https://itch.io/jam/impressions-composing-jam-ost-3) | 📅 23/11;
+> - **✅ 21/11 →**  Definido gênero de foco em aprendizagem/desenvolvimento de jogos [[Now - Genero de Foco + Ferramentas|(Puzzle e Adventure)]]; %% | 📅 23/11 %%
+> - **✅ 22/11 →** Criado faixa [[PRJ-Prisma-Musica-Realms-Unseen|ambient/drone]] para [Impressions Composing Jam](https://itch.io/jam/impressions-composing-jam-ost-3); %% | 📅 23/11 %%
 > - **✅ 24/11 →** Definido os 2 jogos a ser desenvolvido ainda em 2025;
+> - **✅ 11/12 →** 🔥Criando album [[PRJ-Oddada|🎶 inner child · vol. 1]] com o aplicativo/jogo [ODDADA](https://store.steampowered.com/app/1627870/ODDADA/);  %% | ❌ 30/11 → ❌ 7/12 → 📅 11/12%%
+> - 
 > - …
 
 
@@ -95,7 +99,7 @@ O que ando fazendo no tempo livre?
 - **🎶 Ouvindo**
 	- …
 - **🕹 Jogando**
-	- Tinykin (Plataforma 3D)
+	- Prince of Persia (2008)
 	- Erica (FMV)
 	- River Tails (Coop)
 - **📖 Lendo**

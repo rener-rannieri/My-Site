@@ -1,7 +1,7 @@
 ---
-title: 🎵 Faixa - Realms Unseen
+title: 🎵 Realms Unseen
 aliases:
-- 🎵 Faixa - Realms Unseen
+- 🎵 Realms Unseen
 cover: [[Realms-Unseen-Cover.webp]]
 description: "Uma transmissão interestelar na imensidão do universo."
 tags:
@@ -19,7 +19,7 @@ tags:
 
 ---
 
-<iframe width="100%" height="300" scrolling="no" frameborder="no" allow="autoplay" src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/soundcloud%253Atracks%253A2217164144&color=%23ff5500&auto_play=false&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true&visual=true"></iframe><div style="font-size: 10px; color: #cccccc;line-break: anywhere;word-break: normal;overflow: hidden;white-space: nowrap;text-overflow: ellipsis; font-family: Interstate,Lucida Grande,Lucida Sans Unicode,Lucida Sans,Garuda,Verdana,Tahoma,sans-serif;font-weight: 100;"><a href="https://soundcloud.com/rener-rannieri" title="Rener Rannieri" target="_blank" style="color: #cccccc; text-decoration: none;">Rener Rannieri</a> · <a href="https://soundcloud.com/rener-rannieri/realms-unseen" title="Realms Unseen" target="_blank" style="color: #cccccc; text-decoration: none;">Realms Unseen</a></div>
+<iframe width="100%" height="166" scrolling="no" frameborder="no" allow="autoplay" src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/soundcloud%253Atracks%253A2217164144&color=%23ff5500&auto_play=false&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true"></iframe><div style="font-size: 10px; color: #cccccc;line-break: anywhere;word-break: normal;overflow: hidden;white-space: nowrap;text-overflow: ellipsis; font-family: Interstate,Lucida Grande,Lucida Sans Unicode,Lucida Sans,Garuda,Verdana,Tahoma,sans-serif;font-weight: 100;"><a href="https://soundcloud.com/korux-collective" title="KŌRÜX" target="_blank" style="color: #cccccc; text-decoration: none;">KŌRÜX</a> · <a href="https://soundcloud.com/korux-collective/realms-unseen" title="Realms Unseen" target="_blank" style="color: #cccccc; text-decoration: none;">Realms Unseen</a></div>
 
 “Realms Unseen” é uma faixa original composta para a [Impressions Composing Jam #3](https://itch.io/jam/impressions-composing-jam-ost-3) , inspirada pelo tema _Reinos Invisíveis_ e guiada por três imagens de referência que evocam mistério, silêncio e vastidão do universo.
 
@@ -67,15 +67,13 @@ As limitações **técnicas do BandLab**, especialmente em automações, direcio
 
 # 📡 Refs.
 
-- [Impressions Composing Jam #3 | Itch.io](https://itch.io/jam/impressions-composing-jam-ost-3) → A base para esse projeto;
-- Spotify → Inspiração;
-- [BandLab](https://www.bandlab.com/) → Produção;
-- Capa →  Imagem de <a href="https://pixabay.com/pt/users/piro4d-2707530/?utm_source=link-attribution&utm_medium=referral&utm_campaign=image&utm_content=1820063">PIRO</a> por <a href="https://pixabay.com/pt//?utm_source=link-attribution&utm_medium=referral&utm_campaign=image&utm_content=1820063">Pixabay</a>
-- [Analog Film Emulator](https://29a.ch/film-emulator/) → Edição da capa;
-- [Obsidian](https://obsidian.md/) → Gerenciamento do projeto;
-- [Soundcloud](https://soundcloud.com) → Publicação;
-- ChatGPT → Revisão do texto;
-- Notas →  [[ATL_1500m-Res-Soft-Music-Prod-1|🏃‍♂️ Pesquisa - Softwares - Produção Musical - 1]] e [[ATL_1500m-Res-Soft-Music-Prod-2|🏃‍♂️ Pesquisa - Softwares - Produção Musical - 2]].
+- Geren. do projeto → [Obsidian](https://obsidian.md/)
+- Inspiração → [Impressions Composing Jam #3](https://itch.io/jam/impressions-composing-jam-ost-3) e Spotify
+- Produção → [BandLab](https://www.bandlab.com/)
+- Capa → [Analog Film Emulator](https://29a.ch/film-emulator/) (edição), e imagem de <a href="https://pixabay.com/pt/users/piro4d-2707530/?utm_source=link-attribution&utm_medium=referral&utm_campaign=image&utm_content=1820063">PIRO</a> por <a href="https://pixabay.com/pt//?utm_source=link-attribution&utm_medium=referral&utm_campaign=image&utm_content=1820063">Pixabay</a>
+- Publicação → [Soundcloud](https://soundcloud.com)
+- Revisão → ChatGPT
+- Notas →  [[ATL_1500m-Res-Soft-Music-Prod-1|🏃‍♂️ Pesquisa - Softwares - Produção Musical - 1]] e [[ATL_1500m-Res-Soft-Music-Prod-2|🏃‍♂️ Pesquisa - Softwares - Produção Musical - 2]]
 
 
 ---
