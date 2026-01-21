@@ -23,8 +23,8 @@ tags:
 
 ### ✨ Novidades
 
-- Implementado o espaçod e aprendizagem [[_OlympiA|🥇 OlympiA]];
-	- Implementado o sub-espaço [[_OlympiA#🏃‍♂️ Atletismo|🏃‍♂️ Atletismo]]
+- Implementado o espaçod e aprendizagem [[_Lab-A|🥇 OlympiA]];
+	- Implementado o sub-espaço [[_Lab-A#🏃‍♂️ Atletismo|🏃‍♂️ Atletismo]]
 
 %% 
 # ✅ Tarefas

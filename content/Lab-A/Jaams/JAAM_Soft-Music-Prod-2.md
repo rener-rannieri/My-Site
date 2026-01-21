@@ -1,8 +1,9 @@
 ---
 status: ✅ Done
-title: 🏃‍♂️ 1500m - Pesquisa - Softwares - Produção Musical - 2
+title: ⏱️ Softwares - Produção Musical - 2
 aliases:
-  - 🏃‍♂️ Pesquisa - Softwares - Produção Musical - 2
+  - ⏱️ Softwares - Produção Musical - 2
+mode: macro
 start: 2025-11-11
 end: 2025-11-19
 duration: 4
@@ -12,13 +13,10 @@ tags:
   - software
 ---
 
-# 🏋️ Aquecimento
-
-> [!info]- Sobre  
-> Momento de alongar, respirar e alinhar o foco. Aqui defino o **objetivo**, crio **restrições** e escolho os **recursos** que me sustentam na prova.
+# 🏁 Inicio
 
 > [!cite]+ Contexto
-> Produzindo a faixar para a **jam**[[PRJ-Prisma-Musica-Realms-Unseen]], eu percebi que embora o Bandlab seja interessante, ele é pago pelos motivos errados. 
+> Produzindo a faixar para a **jam**[[PRJ-Musica-Realms-Unseen]], eu percebi que embora o Bandlab seja interessante, ele é pago pelos motivos errados. 
 > Então por agora, que sou iniciante na música, pensei em procurar um DAW open source, ou mais gratuito que o bandlab.
 
 > [!success]+ **Objetivo**  
@@ -26,7 +24,7 @@ tags:
 
 > [!summary]+ Detalhes
 > - 📅 **Período:** 11/11/2025 →  19/11/2025
-> - 🏃‍♂️ **Modalidade:**  1500m (3-6h)
+> - 🏃‍♂️ **Modalidade:**  Macro (3-6h)
 > - ⏱ **Duração:**  4 horas
 
 > [!example]+ Recursos e Suporte 
@@ -37,20 +35,14 @@ tags:
 
 ---
 
-# 🏃‍♂️ Prova
-
-> [!info]- Sobre
-> É hora da prova! É o trecho onde o esforço encontra o foco.
+# 📖 Meio
 
 …
 
 
 ---
 
-# 🥇 Chegada
-
-> [!info]- Sobre
-> O momento de desacelerar, revisar a prova e ver o que foi conquistado.
+# 🥇 Fim
 
 > [!success]+ Resultado  
 > - A melhor maneira por enquanto, para se aventurar na música, é através de aplicativos gamificados e assistivos;

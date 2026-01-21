@@ -126,8 +126,6 @@ Este é (+ ou -) o planejamento das versões de desenvolvimento do site — um r
 
 ## 📬 Inbox
 
-- Projetos
-	- AntiDoomScrooling
 - Notas
 	- Moc Aprendizados
 

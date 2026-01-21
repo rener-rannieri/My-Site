@@ -73,7 +73,7 @@ As limitações **técnicas do BandLab**, especialmente em automações, direcio
 - Capa → [Analog Film Emulator](https://29a.ch/film-emulator/) (edição), e imagem de <a href="https://pixabay.com/pt/users/piro4d-2707530/?utm_source=link-attribution&utm_medium=referral&utm_campaign=image&utm_content=1820063">PIRO</a> por <a href="https://pixabay.com/pt//?utm_source=link-attribution&utm_medium=referral&utm_campaign=image&utm_content=1820063">Pixabay</a>
 - Publicação → [Soundcloud](https://soundcloud.com)
 - Revisão → ChatGPT
-- Notas →  [[ATL_1500m-Res-Soft-Music-Prod-1|🏃‍♂️ Pesquisa - Softwares - Produção Musical - 1]] e [[ATL_1500m-Res-Soft-Music-Prod-2|🏃‍♂️ Pesquisa - Softwares - Produção Musical - 2]]
+- Notas →  [[JAAM_Soft-Music-Prod-1|🏃‍♂️ Pesquisa - Softwares - Produção Musical - 1]] e [[JAAM_Soft-Music-Prod-2|🏃‍♂️ Pesquisa - Softwares - Produção Musical - 2]]
 
 
 ---

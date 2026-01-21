@@ -9,7 +9,7 @@ aliases:
 
 ---
 
-# [[_OlympiA|🧠 Lab-A]]
+# [[_Lab-A|🧠 Lab-A]]
 
 > [!info]- Info
 > Momento de alinhar os motores. Aqui defino o **objetivo**, 

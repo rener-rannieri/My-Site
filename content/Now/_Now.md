@@ -24,40 +24,45 @@ Pense nisso como um pequeno diário de bordo — um registro das **coisas que me
 
 O que estou desenvolvendo agora (**delimitado por prazos**):
 
-> 🎞 **Animação:**
-> - 🔥 Fazendo [[93c156d511|curso]] de roteiro e storytelling na [Udemy](https://www.udemy.com/course/historiaeroteiro) (Unidade 1 a 3) | ❌ 14/12 → 📅 21/12; %% Unidade 3 a 6: 04/01 → 01/02 %%
-> - 🔥 Criando Roteiro Spec da série animada *Star Trek - Lower Decks* | 📅 21/12; %% [[c15deb9e2f]] %%
-> - 🔥 Pesquisando sobre a relação comum entre tema e idade para animação | ❌ 01/12 → ❌ 07/12 → → 📅 21/12; %% [[e5d5c35af4]] ==rushar isso em um unico dia! ou sabado e segunda…==%%
+%%
 
-> 🎮 **Jogos:**
-> - 🔥 Desenvolvendo [[PRJ-Jogos-Roberto-O-Robo|jogo narrativo]] com Twine | ❌ 7/12 → 📅 21/12; %% [[d3fe2442db]] %%
-> - 🔥 Criando perfil centralizado e coletivo para publicar os diferentes tipos de projetos — KŌRÜX | ❌ 01/12 → ❌ 13/12 → 📅;
+> **🌞 Espiritual e Saúde Mental**
+> - Estudo | 📅 18/01 - [[c22b55b5de]]
+> - Revisar: 1 Atitude | 📅 25/01 - [[🌌 Sistema Solar#^paungx|…]] 
+> - Revisar: 2 Autoconceitos | 📅 25/01 - [[5913f3ca2b]]
+> - ✅ Revisar: 1 Atitude | 📅 19/01
 
-> 💎 **Prisma:**
+%%
+
+> **📦 Trabalho | Logística**
+> - 🔥 91a6d1e58b | 📅 24/01; %% [[91a6d1e58b]] %%
+> - 🔥 2c4a372248 | 📅 28/02; %% [[2c4a372248]] %%
+> - 🔥 Fazendo cursos na plataforma SEST SENAT (0/3) | 📅 28/03; %% [[a5b3fb132f]] %%
+
+> **🎞 Portifólio | Animação (Roteiro)**
+> - 🔥 Pesquisa: Roteiro p/ animação | 📅 24/01;  %% [[d2cbb050f4]] %%
+> - ⏭ Fazendo [[93c156d511|curso]] de roteiro e storytelling na [Udemy](https://www.udemy.com/course/historiaeroteiro) | 📅 28/02;
+
+> **💎 Prisma**
 > - 🏄🏽‍♂️ [[Prisma_Surf_1-Musica|Surfando]] em música;
-> - 🔥Criando faixa para [Music Composer Jam #2](https://itch.io/jam/music-composer-jam-2) | 📅 20/12;
-> - 🔥Criando album com o aplicativo [Rytmik Studio](https://store.steampowered.com/app/657280/Rytmik_Studio/) | 📅 11/01; %% [[f1d1c0b971]] %%
-> - …
-> - ⏭ Albúm para [Friendly Music "Jamuary"](https://itch.io/jam/friendly-music-jamuary-2026)
+> - 🔥Criando albúm *space ambient* com  [VCV Rack](https://vcvrack.com) para [Friendly Music "Jamuary"](https://itch.io/jam/friendly-music-jamuary-2026) | 📅 03/02; %% [[PRJ - VCV Rack - 1]] - NEXT: [[PRJ - VCV Rack 2 - Minimal Techno]] %%
+> - 🔥 Refletindo sobre os limites da arte e do design para mim e como eu me expresso | 📅 21/01; %% falta só definir os caminhos de desenhar %%
+> - 🔥 [Art Jam - Design an Emote](https://itch.io/jam/art-jam-design-an-emote) | 📅 07/02; %% [[3907f49d6b]] %%
+> - ⏭ Zine de fotografia macro | 📅 07/02; %% [[56250a923d]] %%
+> - ⏭ 96582dece7 %% revisar o prisma, adicionando os projetos prontos %%
 
-> 🚧 **Desenvolvimento do Site**
-> - 🔥 [[SU_VSN_0-0-5|🧩 0.0.5]] (OlympyA → Trihas)
-> - 🔥 [[SU_VSN_0-0-7|🧩 0.0.7]] (Jardim Digital)
-> - 🔥 [[SU_VSN_0-0-X|🧩 0.0.X]] (Portifolio Page)
+> **🧠 Lab-A**
+> - 🧫 Os 25 Livros: [[EXP_Os-25-Livros-ed-2026#🔥 Lendo|Janeiro]]  | 📅 20/12;
 
-…
-…
-…
+> **🚧 Outros**
+> - 🧠 Revisando a estrutura do Lab-A | 📅 01/03; %% [[1aa935342f]] %%
+> - 🧠 Finalizando limpezas de final de ano | 📅 11/01; %% [[Final de Ano - 2025]] , NEXT → [[2387aad8eb|Revisão Universo]] %%
 
-> ✅ **Finalizado (Últimos 10)**
-> - **✅ 15/11 →**  Revisando notas do evento organizado por [Estúdio Escola de Animação](https://estudioescola.com.br);
-> - **✅ 19/11 →**  [[SU_VSN_0-0-6|🧩 0.0.6]] (Now Page)
-> - **✅ 21/11 →**  Definido gênero de foco em aprendizagem/desenvolvimento de jogos [[Now - Genero de Foco + Ferramentas|(Puzzle e Adventure)]]; %% | 📅 23/11 %%
-> - **✅ 22/11 →** Criado faixa [[PRJ-Prisma-Musica-Realms-Unseen|ambient/drone]] para [Impressions Composing Jam](https://itch.io/jam/impressions-composing-jam-ost-3); %% | 📅 23/11 %%
-> - **✅ 24/11 →** Definido os 2 jogos a ser desenvolvido ainda em 2025;
-> - **✅ 11/12 →** 🔥Criando album [[PRJ-Oddada|🎶 inner child · vol. 1]] com o aplicativo/jogo [ODDADA](https://store.steampowered.com/app/1627870/ODDADA/);  %% | ❌ 30/11 → ❌ 7/12 → 📅 11/12%%
-> - 
-> - …
+%%
+
+- Next → [[4 - 🧠 SPOA-GPCEV#⏭ Next]]
+
+%%
 
 
 ---
@@ -67,8 +72,7 @@ O que estou desenvolvendo agora (**delimitado por prazos**):
 De **out/2025** até **mar/2026**, tenho a intenção de:
 
 - 🌐 Publicar os principais espaços do meu [[_Site-Desenvolvimento|site]] e habituar-se ao fluxo de trabalho através da [[LOG_Outubro-2025#^zul4lb|aprendizagem pública]];
-- 🎞 Revisar os fundamentos da narrativa ficcional, aprender roteiro audiovisual (para animação) e publicar ao menos 5 projetos (0/5);
-- 🎮 Aprender GDevelop e publicar no mínimo 3 jogos (0/3);
+- 🎞 Revisar os fundamentos da narrativa ficcional, aprender roteiro audiovisual (para animação) e publicar ao menos 3 projetos (0/3);
 - 💎 Publicar ao menos 5 projetos através do espaço [[_Prisma|Prisma]] (2/5);
 - 🧠 Retornar a ler e a estudar diariamente nos moldes do *Basb* e *Zetellkasten*;
 - 🌞 Fortalecer a rotina de meditação;
@@ -77,6 +81,7 @@ De **out/2025** até **mar/2026**, tenho a intenção de:
 
 Em um nível mais amplo, essas são as minhas prioridades:
 
+- 🌟 Viver através da imaginação;
 - 🌟 Praticar a habilidade de Ser aqui e agora;
 - 🌟 Viver através da honestidade e fraternidade;
 - 🌟 Manter o estilo de trabalho com base em aprendizagem e criatividade;
@@ -94,17 +99,7 @@ Em um nível mais amplo, essas são as minhas prioridades:
 
 O que ando fazendo no tempo livre?
 
-- **🎞 Assistindo**
-	- Star Trek - Lower Decks
-- **🎶 Ouvindo**
-	- …
-- **🕹 Jogando**
-	- Prince of Persia (2008)
-	- Erica (FMV)
-	- River Tails (Coop)
-- **📖 Lendo**
-	- Gêneros Cinematográficos - Luis Nogueira
-	- Making Music - Dennis DeSantis
+![[_Caleidoscopio#^now-caleido]]
 
 
 ---
@@ -113,16 +108,11 @@ O que ando fazendo no tempo livre?
 
 O que venho pensando?
 
-- **O desafio de aprender desenvolvimento de jogos.** 
-	- *Criar jogos é complexo, e continuo me perguntando como tornar essa jornada intencional, produtiva e agradável.*
-- **É possível criar música mesmo sem saber teoria musical?**
-	- *Há gêneros musicais, abordagens e aplicativos que facilitam a produção musical.*
-	- *Eu não tenho a pretensão de ser um gênio da música ou fazer isso profissionalmente, quero somente criar música para meus projetos audiovisuais — e para isso, mais vale colocar a mão na massa e tentar algo —, e assim tornar o processo divertido.*
 - **Humanos e histórias.** 
-	- *Estou aprendendo que histórias é sobre transferir experiências humanas para outros humanos. Parece ter algo de mágico nas narrativas, que comunica melhor e a torna mais memorável, quando o conhecimento é constituído com emoções.*
+	- *Estou aprendendo que histórias é sobre transferir experiências humanas para outros humanos. Parece ter algo de mágico nas narrativas, que comunica melhor e a torna mais memorável, quando o conhecimento é constituído com a emoção da narrativa.*
 - **Internet, foco, entretenimento e descanso.** 
 	- *Ainda penso muito sobre a posição da internet em minha vida. Limitar os estímulos digitais vem se provando alta sabedoria.*
-	- *Em resumo, me vejo cada vez mais criando momentos “off-grid” — longe de toda conexão digital, para estar com as pessoas, se divertir e descansar; por efeito, me sinto mais satisfeito e equilibrado.*
+	- *Em resumo, cada vez mais crio momentos “off-grid” — longe de toda conexão digital, para estar com as pessoas, se divertir e descansar; por efeito, me sinto mais satisfeito e equilibrado.*
 
 
 ---
@@ -131,9 +121,6 @@ O que venho pensando?
 > Essa é uma **now page**, inspirada no movimento criado por [Derek Sivers](https://nownownow.com/about).  
 > A ideia é simples: criar um espaço calmo e intencional para mostrar **o que está acontecendo agora**, longe do ritmo frenético das redes sociais.
 > Diferente da *about page*, que fala sobre quem eu sou, ou do [[_Log|📑 Log]], que reúne os resumos de cada mês, a **now page** é o espaço para dizer **em que momento estou**.
-
-> [!abstract]- Arquivo
-> *(em breve…)*
 
 > [!seealso]- Veja Também
 > → [[_Log|📑 Log]].
